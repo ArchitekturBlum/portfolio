@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Luis Blum, Architektur</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Luis Blum studiert Architektur. Drei Projekte, vom ersten Volumen bis zum Detail, mit drehbaren 3D-Modellen.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav" id="nav">
+  <a class="logo" href="#start"><img src="img/blume.png" alt="" width="24" height="34">Luis Blum</a>
+  <nav aria-label="Hauptnavigation"><a href="#profil">About me</a><a href="#projekte">Projekte</a><a href="#awards">Awards</a><a href="#kontakt">Kontakt</a></nav>
+</header>
+<main>
+<section class="stage hero dark" id="start">
+  <canvas id="v-start" aria-hidden="true"></canvas>
+  <div class="over"><h1>Luis Blum</h1><p class="sub">Architektur beginnt mit einer Idee und wächst durch digitale Werkzeuge.</p></div>
+</section>
+
+<section class="profil erf dark" id="profil">
+  <h2>Ziele und Arbeitsweise</h2><div>
+  <div><h3>Mein Ziel</h3><p>Ich möchte Architektur schaffen, die mehr ist als eine Ansammlung leerer Geometrien. Räume sollen Atmosphäre vermitteln und Menschen das Gefühl geben, sich wohlzufühlen. Ich bin überzeugt, dass sich dieser Anspruch mit einem verantwortungsvollen und nachhaltigen Umgang mit Ressourcen verbinden lässt.</p></div>
+  <div><h3>Meine Arbeitsweise</h3><p>Meine Arbeitsweise verbindet spontane Ideen mit digitaler Weiterentwicklung. Gedanken, Beobachtungen und erste Skizzen halte ich zunächst in meinem Notizbuch fest. Später greife ich sie am Computer wieder auf, ordne sie und entwickle daraus Schritt für Schritt digitale Entwürfe. Dabei ist mir wichtig, den offenen Charakter des Skizzierens mit einer effizienten und präzisen Arbeitsweise zu verbinden.</p></div></div>
+</section>
+<section class="erf dark"><h2>Erfahrungen</h2><div>
+  <div><h3>Werkstudent</h3><p>Seit meinem ersten Semester arbeite ich als Werkstudent in einem Architekturbüro. Dort kann ich die Inhalte aus dem Studium direkt in der Praxis anwenden und gleichzeitig neue Erfahrungen sammeln.</p></div>
+  <div><h3>Wettbewerbe</h3><p>Ich stelle mein Können gerne in Wettbewerben unter Beweis. Deshalb habe ich bereits an verschiedenen Studierendenwettbewerben teilgenommen und bin Teil des Nationalteams für Digital Construction.</p></div>
+  <div><h3>Forschung</h3><p>Im BIM.Labor meiner Hochschule bin ich Teil einer Forschungsgruppe, die stabile Scan-to-BIM-Workflows entwickelt. Ziel ist es, historische Bausubstanz digital zu erfassen und langfristig zu sichern.</p></div>
+  <div><h3>Studium</h3><p>Der Schwerpunkt meiner Hochschule liegt auf dem konstruktiven Entwerfen. Aus eigenem Interesse ergänze ich diesen Fokus durch digitale Werkzeuge und Arbeitsweisen.</p></div>
+</div></section>
+<section class="ueber" id="projekte"><h2>Projekte</h2><div class="trio zwei"><a href="#too-turned"><img src="img/u1.webp" width="1125" height="990" alt="Modell der Kletterhalle" loading="lazy"><h3>Projekt /1</h3><span>Too Turned</span></a><a href="#werk-kunst"><img src="img/u2.webp" width="1128" height="990" alt="Ansicht des Holzbaus" loading="lazy"><h3>Projekt /2</h3><span>Werk.Kunst.</span></a></div></section>
+
+<section class="stage light" id="too-turned">
+  <canvas id="v-climb" tabindex="0" role="img" aria-label="Drehbares 3D-Modell der Kletterhalle Too Turned"></canvas>
+  <div class="over"><h2>Projekt /1</h2><p class="name">Too Turned</p><p>Im Rahmen des Projekts entwickelte ich mit Grasshopper zunächst einen parametrischen Entwurf für eine Kletterhalle. Die Form und Ausrichtung passte ich an die verfügbaren Sonnenstunden an.</p></div>
+  <p class="status">Modell wird geladen</p>
+  <div class="ctrl">
+    <div class="seg" role="group" aria-label="Schnittrichtung"><button data-axis="x" aria-pressed="true">Schnitt</button><button data-axis="z" aria-pressed="false">Geschosse</button></div>
+    <label class="rng"><span>Aufschneiden</span><input type="range" id="cut" min="0" max="100" value="0"></label>
+    <button class="tog" data-hide="wand,griffe,glas,rahmen,gitter" aria-pressed="true">Hülle</button>
+    <button class="tog" data-hide="park,gruen" aria-pressed="true">Park</button>
+    <span class="zoom"><button data-z="1.18" aria-label="Verkleinern">−</button><button data-z=".85" aria-label="Vergrößern">+</button></span>
+  </div>
+</section>
+<div class="body">
+  <dl class="facts"><div><dt>Projektinhalt</dt><dd>Kletterhallenentwurf</dd></div><div><dt>Zeitraum</dt><dd>Sommersemester 2026</dd></div><div><dt>Besonderheit</dt><dd>Parametrisch entworfen</dd></div><div><dt>Werkzeug</dt><dd>Rhino, Grasshopper</dd></div></dl>
+  <figure class="full"><img src="img/c-persp.webp" width="2000" height="1365" alt="Perspektive der Kletterhalle im Park" loading="lazy"></figure>
+  <div class="split"><h3>Formfindung</h3><p>Der Grundriss wird in die Höhe gestapelt, Ebene für Ebene gedreht und zur Hülle verbunden. Die Sonnenanalyse prüft das Ergebnis: Form und Ausrichtung sind so angepasst, dass sich die großen Glasflächen im Sommer weniger aufheizen.</p></div>
+  <div class="steps">
+    <figure><img width="330" height="405" src="img/c-f1.webp" alt="" loading="lazy"><figcaption>Rechteck</figcaption></figure><figure><img width="310" height="405" src="img/c-f2.webp" alt="" loading="lazy"><figcaption>Verschieben</figcaption></figure><figure><img width="385" height="405" src="img/c-f3.webp" alt="" loading="lazy"><figcaption>Drehen</figcaption></figure><figure><img width="395" height="405" src="img/c-f4.webp" alt="" loading="lazy"><figcaption>Verbinden</figcaption></figure><figure><img width="300" height="405" src="img/c-sunnw.webp" alt="Sonnenstunden auf der Nordwestseite" loading="lazy"><figcaption>Sonne, Nordwest</figcaption></figure><figure><img width="300" height="405" src="img/c-sunso.webp" alt="Sonnenstunden auf der Südostseite" loading="lazy"><figcaption>Sonne, Südost</figcaption></figure>
+  </div>
+  <div class="split"><h3>Raumbildung</h3><p>Der Weg folgt dem Ablauf vor Ort: vom Empfang über die Umkleiden zu den offenen Kletter- und Aufenthaltsbereichen. Der Erschließungskern bleibt stehen, die Ebenen drehen sich um ihn.</p></div>
+  <div class="axo"><figure><img src="img/c-axo.webp" width="1560" height="1650" alt="Explosionszeichnung mit Dach, Kern, Glasfassade und Kletterwand" loading="lazy"><figcaption>Dach, Glasfassade, Kletterwände und Kern</figcaption></figure></div>
+  <div class="floors"><div class="tabs" role="group" aria-label="Geschoss wählen" id="tabs"></div><figure><img width="1250" height="1169" id="plan" src="img/c-eg.webp" alt="Grundriss Erdgeschoss"><figcaption id="plancap"></figcaption></figure></div>
+  <div class="split"><h3>Schnitt und Ansicht</h3><p>Anschließend überführte ich den digitalen Entwurf in ein konstruktives Konzept und arbeitete die bauliche Umsetzung weiter aus.</p></div>
+  <figure class="bleed"><img src="img/c-pano.webp" width="3000" height="1070" alt="Schnitt A-A und Ansicht Süd" loading="lazy"><figcaption>Schnitt A-A und Ansicht Süd</figcaption></figure>
+  <div class="duo wide-l"><figure><img src="img/c-detail.webp" width="2176" height="2600" alt="Detail Dachanschluss mit Attika, Vordach und Glasfassade" loading="lazy"><figcaption>Dachanschluss, im Original M 1:5</figcaption></figure>
+    <div class="stack"><div><h3>Konstruktion</h3><p>Attika, Vordach und Glasfassade treffen in einem Punkt zusammen. Ein Isokorb trennt das auskragende Fertigteil thermisch von der Decke.</p></div><figure><img src="img/c-modell.webp" width="1195" height="896" alt="Holzmodell der Kletterhalle mit Park" loading="lazy"><figcaption>Modell 1:500</figcaption></figure></div></div>
+  <div class="axo"><figure><img src="img/c-anschluss.webp" width="1578" height="2139" alt="Fassadenschnitte und Ansichtsausschnitte der Anschlüsse" loading="lazy"><figcaption>Dach, Decke und Sockel in Schnitt und Ansicht</figcaption></figure></div>
+  <div class="duo"><figure><img src="img/c-site.webp" width="2000" height="1494" alt="Lageplan des Parks" loading="lazy"><figcaption>Der Park führt das Klettern nach draußen</figcaption></figure><figure><img src="img/c-schwarz.webp" width="1759" height="1495" alt="Schwarzplan" loading="lazy"><figcaption>Konzeptioneller Schwarzplan</figcaption></figure></div>
+</div>
+
+<section class="stage wood dark" id="werk-kunst">
+  <canvas id="v-holz" tabindex="0" role="img" aria-label="Drehbares 3D-Modell des Holzbaus Werk.Kunst., in Schichten zerlegbar"></canvas>
+  <div class="over"><h2>Projekt /2</h2><p class="name">Werk.Kunst.</p><p>In diesem Projekt entwarf ich einen eingeschossigen Holzbau und entwickelte die Bauteile parametrisch.</p></div>
+  <p class="status">Modell wird geladen</p>
+  <div class="ctrl">
+    <label class="rng"><span>Auseinanderziehen</span><input type="range" id="pull" min="0" max="100" value="0"></label>
+    <button class="tog" data-hide="deckung,dachbau,sparren" aria-pressed="true">Dach</button>
+    <button class="tog" data-hide="fassade" aria-pressed="true">Fassade</button>
+    <span class="zoom"><button data-z="1.18" aria-label="Verkleinern">−</button><button data-z=".85" aria-label="Vergrößern">+</button></span>
+  </div>
+</section>
+<div class="body">
+  <dl class="facts"><div><dt>Projektinhalt</dt><dd>Eingeschossiger Holzbau</dd></div><div><dt>Umfang</dt><dd>Entwurf bis Ausführungsplanung</dd></div><div><dt>Besonderheit</dt><dd>Darstellung</dd></div><div><dt>Raster</dt><dd>5 Meter</dd></div></dl>
+  <figure class="full"><img src="img/h-no.webp" width="2000" height="1028" alt="Holzbau von Nordosten" loading="lazy"></figure>
+  <div class="split"><h3>Zusammensetzung</h3><p>Dabei untersuchte ich, wie sich konstruktive Details im 3D-Modell konzeptionell und zugleich präzise darstellen lassen.</p></div>
+  <div class="zus"><figure><img src="img/h-axo.webp" width="795" height="2082" alt="Explosionszeichnung des Holzbaus" loading="lazy"></figure><div class="quad" id="lay"></div></div>
+  <figure class="full"><img src="img/h-schnitt.webp" width="2400" height="964" alt="Schnitt A-A durch den Holzbau" loading="lazy"><figcaption>Schnitt A-A, im Original M 1:50</figcaption></figure>
+  <h3>Fassadenschnitt</h3>
+  <div class="trio fas"><figure><img src="img/h-f1.webp" width="660" height="1995" alt="Schnitt durch die Westfassade" loading="lazy"><figcaption><b>Schnitt</b>OSB-Platten wirken als Dampfbremse, Fugen und Ecken sind luftdicht verklebt. Das Schraubpfahlfundament trägt die Stütze über verstellbare Pfostenträger.</figcaption></figure><figure><img src="img/h-f2.webp" width="873" height="1995" alt="Ansicht der Westfassade" loading="lazy"><figcaption><b>Ansicht</b>Das vorgefertigte Holz-Glas-Element kommt ohne Deckleisten aus. Die Fassadenleisten liegen 2 cm auseinander.</figcaption></figure><figure><img src="img/h-f3.webp" width="900" height="1662" alt="Westfassade in Thermo-Lärche" loading="lazy"><figcaption><b>Material</b>Thermo-Lärche bekleidet die vorgehängte, hinterlüftete Fassade.</figcaption></figure></div>
+  <div class="trio"><figure><img width="952" height="658" src="img/h-n1.webp" alt="Hauptträger an Stütze" loading="lazy"><figcaption>Hauptträger an Stütze, Hirnholzverbinder 50 × 150 mm</figcaption></figure><figure><img width="956" height="658" src="img/h-n2.webp" alt="Pfette und Stütze" loading="lazy"><figcaption>Pfette und Stütze, Fichte 200 × 300 und 200 × 200 mm</figcaption></figure><figure><img width="949" height="654" src="img/h-n3.webp" alt="Nebenträger an Hauptträger" loading="lazy"><figcaption>Nebenträger an Hauptträger, Senkkopfschrauben 8 × 200 mm</figcaption></figure></div>
+  <div class="duo"><figure><img width="2000" height="1113" src="img/h-innen.webp" alt="Innenraum mit Werktischen" loading="lazy"><figcaption>Innenraum</figcaption></figure><figure><img width="2000" height="1031" src="img/h-sw.webp" alt="Holzbau von Südwesten" loading="lazy"><figcaption>Fassade aus Thermo-Lärche, hinterlüftet</figcaption></figure></div>
+</div>
+
+<section class="aw dark" id="awards"><figure><img width="1076" height="717" src="img/p-ki.webp" alt="KI-Bild: Lernort der Zukunft" loading="lazy"><figcaption>Lernort der Zukunft, KI-Bild</figcaption></figure>
+  <div><h2>Awards</h2><ul><li><b>2026</b><div><h3>2. Platz</h3>Deutsche Meisterschaft Digital Construction, WorldSkills Germany</div></li><li><b>2026</b><div><h3>3. Platz</h3>Rheinland-Pfalz-Meisterschaft Digital Construction, WorldSkills Germany</div></li><li><b>2025</b><div><h3>3. Platz</h3>Lernort der Zukunft, KI-Bildgeneration, Interdisziplinäres Zentrum für Bildungsräume, Universität Siegen</div></li><li><b>2025</b><div><h3>Werkschau</h3>Abgabe wurde bei der Werkschau ausgestellt</div></li></ul></div></section>
+</main>
+<footer id="kontakt"><div><h2>Kontakt</h2><p><a href="https://de.linkedin.com/in/luis-blum-497127448" target="_blank" rel="noopener noreferrer">LinkedIn</a></p><small>© 2026 Luis Blum<span><a href="datenschutz.html">Datenschutz</a></span></small></div><img width="1260" height="905" src="img/p-skizze.webp" alt="Handskizze einer Kirche mit zwei Türmen" loading="lazy"></footer>
+<dialog id="box"><button aria-label="Schließen">Schließen</button><div><img alt=""></div></dialog>
+<script src="viewer.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
